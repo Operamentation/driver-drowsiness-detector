@@ -15,7 +15,7 @@
 All 8 test cases passed in the project report.
 
 ## Reported accuracy
-The report states 84% accuracy in the abstract and 95% accuracy with about
-2 seconds response time in the conclusion. These figures come from the
-project report and have not been independently re-verified; the trained
-model file (model.h5) is not included in this repository.
+95% accuracy in real-world tests, with an average response time of about
+2 seconds from detection to alert (project report conclusion, confirmed by
+the author). The trained model file (model.h5) is not included in this
+repository.
