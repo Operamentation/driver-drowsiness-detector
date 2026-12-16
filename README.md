@@ -17,3 +17,15 @@ python3 -m unittest discover tests
 Computer-vision concepts, geometry with landmark points, state machines (counting consecutive frames), and testing logic without hardware.
 ## Next steps
 Connect a webcam with OpenCV and a face-landmark model, then tune the threshold on real video.
+
+## Streamlit app (project-report code)
+`app_streamlit.py` is the cleaned version of the code from my major project
+report: upload a video, classify frames with a trained Keras model
+(224x224 input), and optionally send a Twilio SMS alert.
+```bash
+pip install -r requirements.txt
+streamlit run app_streamlit.py
+```
+Set `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_FROM_NUMBER` and
+`ALERT_TO_NUMBER` as environment variables. Never commit secrets.
+Test results from the report are in [RESULTS.md](RESULTS.md).
